@@ -8,14 +8,15 @@ class Solution {
 
             if(sb.charAt(i)<sb.charAt(i-1)){
                 sb.setCharAt(i-1,(char)(sb.charAt(i-1)-1));
+                
                 lastindex= i;
             } 
         }
 
 
         for(int i=lastindex;i<sb.length();i++){
-
             sb.setCharAt(i,'9');
+            
         }
 
         return Integer.parseInt(sb.toString());
