@@ -5,6 +5,7 @@ class Solution {
 
         long prefix [] = new long[n];
         prefix[0] = nums[0];
+        
 
         for(int i=1;i<n;i++){
             prefix[i] = prefix[i-1]+nums[i];
@@ -12,7 +13,7 @@ class Solution {
 
 
         long smallsum =Long.MAX_VALUE;
-        long index =0;
+        int index =0;
 
 
 
@@ -20,7 +21,7 @@ class Solution {
 
             long sum1 = (prefix[i]/(i+1));
 
-            long sum2 =  i==n-1?0:((prefix[n-1] - prefix[i])/(n-1-i));
+            long sum2 =  i==n-1?0:(prefix[n-1] - prefix[i])/(n-1-i);
 
             long sum = Math.abs(sum1-sum2);
 
