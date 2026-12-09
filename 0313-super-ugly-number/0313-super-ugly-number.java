@@ -1,7 +1,23 @@
 class Solution {
 
-    public class Pair implements Comparable<Pair>{
-        int prime;
+    // public class Pair implements Comparable<Pair>{
+    //     int prime;
+    //     int pointer;
+    //     int value;
+    //     Pair(int prime,int pointer,int value){
+    //         this.prime = prime;
+    //         this.pointer = pointer;
+    //         this.value = value;
+    //     }
+    //     @Override
+    //     public int compareTo(Pair p1){
+    //         return this.value - p1.value;
+    //     }
+    // }
+
+
+    public class Pair{
+        int prime ;
         int pointer;
         int value;
         Pair(int prime,int pointer,int value){
@@ -9,15 +25,14 @@ class Solution {
             this.pointer = pointer;
             this.value = value;
         }
-        @Override
-        public int compareTo(Pair p1){
-            return this.value - p1.value;
-        }
     }
 
 
     public int nthSuperUglyNumber(int n, int[] primes) {
-        PriorityQueue<Pair> pq = new PriorityQueue<>();
+        PriorityQueue<Pair> pq = new PriorityQueue<>( 
+            (a,b) ->{
+                return a.value - b.value;
+            });
 
          int dp[] = new int[n+1];
 
