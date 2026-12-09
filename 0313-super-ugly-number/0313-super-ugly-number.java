@@ -1,29 +1,44 @@
 class Solution {
-    public int nthSuperUglyNumber(int n, int[] primes) {
 
-         int [] dp = new int[n+1];
-         int[] pointer = new int[primes.length];        
-         Arrays.fill(pointer,1);
+    public class Pair implements Comparable<Pair>{
+        int prime;
+        int pointer;
+        int value;
+        Pair(int prime,int pointer,int value){
+            this.prime = prime;
+            this.pointer = pointer;
+            this.value = value;
+        }
+        @Override
+        public int compareTo(Pair p1){
+            return this.value - p1.value;
+        }
+    }
+
+
+    public int nthSuperUglyNumber(int n, int[] primes) {
+        PriorityQueue<Pair> pq = new PriorityQueue<>();
+
+         int dp[] = new int[n+1];
+
          dp[1] = 1;
 
-         for(int i=2;i<=n;i++){
-
-            long min = Long.MAX_VALUE;
-
-            for(int j=0;j<primes.length;j++){
-                    min = Math.min(min,(long)primes[j]*dp[pointer[j]]);
-            }
-
-            dp[i] = (int)(min);
-
-            for(int j=0;j<primes.length;j++){
-                if((long)(primes[j]*dp[pointer[j]])==min){
-                    pointer[j]++;
-                }
-            }
+         for(int i=0;i<primes.length;i++){
+                pq.add(new Pair(primes[i],1,primes[i]));
          }
 
+         for(int i=2;i<=n;){
 
-       return dp[n];
+                Pair curr = pq.remove();
+
+                if(dp[i-1]!=curr.value){
+                        dp[i] = curr.value;
+                        i++;
+                } 
+
+                pq.add(new Pair(curr.prime,curr.pointer+1,curr.prime*dp[curr.pointer+1]));
+         }
+
+         return dp[n];
     }
 }
