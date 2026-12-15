@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Rishupandey108/OurQuesition/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Rishupandey108/OurQuesition/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Rishupandey108/OurQuesition/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/Rishupandey108/OurQuesition/tree/master/0066-plus-one) |
 | [0228-summary-ranges](https://github.com/Rishupandey108/OurQuesition/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/Rishupandey108/OurQuesition/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/Rishupandey108/OurQuesition/tree/master/0239-sliding-window-maximum) |
@@ -482,6 +483,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/Rishupandey108/OurQuesition/tree/master/0066-plus-one) |
 | [0172-factorial-trailing-zeroes](https://github.com/Rishupandey108/OurQuesition/tree/master/0172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/Rishupandey108/OurQuesition/tree/master/0263-ugly-number) |
 | [0313-super-ugly-number](https://github.com/Rishupandey108/OurQuesition/tree/master/0313-super-ugly-number) |
