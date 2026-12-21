@@ -9,11 +9,14 @@ class Solution {
                 val/=2;
             }else{
 
-                if(val==3 ||val%4==1){
-                    val-=1;
-                }else{
-                    val+=1;
-                }
+               int max1 = integerReplacement((int)val+1);
+               int max2 = integerReplacement((int)val-1);
+
+               if(max1>max2){
+                    val--;
+               }else{
+                val++;
+               }
             }
 
             count+=1;
