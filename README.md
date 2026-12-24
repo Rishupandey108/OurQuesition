@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/Rishupandey108/OurQuesition/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Rishupandey108/OurQuesition/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Rishupandey108/OurQuesition/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/Rishupandey108/OurQuesition/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/Rishupandey108/OurQuesition/tree/master/0066-plus-one) |
 | [0198-house-robber](https://github.com/Rishupandey108/OurQuesition/tree/master/0198-house-robber) |
 | [0228-summary-ranges](https://github.com/Rishupandey108/OurQuesition/tree/master/0228-summary-ranges) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Rishupandey108/OurQuesition/tree/master/0054-spiral-matrix) |
+| [0063-unique-paths-ii](https://github.com/Rishupandey108/OurQuesition/tree/master/0063-unique-paths-ii) |
 | [0463-island-perimeter](https://github.com/Rishupandey108/OurQuesition/tree/master/0463-island-perimeter) |
 | [0542-01-matrix](https://github.com/Rishupandey108/OurQuesition/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/Rishupandey108/OurQuesition/tree/master/0695-max-area-of-island) |
@@ -855,6 +857,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/Rishupandey108/OurQuesition/tree/master/0032-longest-valid-parentheses) |
 | [0045-jump-game-ii](https://github.com/Rishupandey108/OurQuesition/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Rishupandey108/OurQuesition/tree/master/0053-maximum-subarray) |
+| [0063-unique-paths-ii](https://github.com/Rishupandey108/OurQuesition/tree/master/0063-unique-paths-ii) |
 | [0115-distinct-subsequences](https://github.com/Rishupandey108/OurQuesition/tree/master/0115-distinct-subsequences) |
 | [0198-house-robber](https://github.com/Rishupandey108/OurQuesition/tree/master/0198-house-robber) |
 | [0313-super-ugly-number](https://github.com/Rishupandey108/OurQuesition/tree/master/0313-super-ugly-number) |
