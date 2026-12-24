@@ -501,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/Rishupandey108/OurQuesition/tree/master/0172-factorial-trailing-zeroes) |
 | [0263-ugly-number](https://github.com/Rishupandey108/OurQuesition/tree/master/0263-ugly-number) |
 | [0313-super-ugly-number](https://github.com/Rishupandey108/OurQuesition/tree/master/0313-super-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Rishupandey108/OurQuesition/tree/master/0319-bulb-switcher) |
 | [0365-water-and-jug-problem](https://github.com/Rishupandey108/OurQuesition/tree/master/0365-water-and-jug-problem) |
 | [0382-linked-list-random-node](https://github.com/Rishupandey108/OurQuesition/tree/master/0382-linked-list-random-node) |
 | [0441-arranging-coins](https://github.com/Rishupandey108/OurQuesition/tree/master/0441-arranging-coins) |
@@ -1372,4 +1373,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0397-integer-replacement](https://github.com/Rishupandey108/OurQuesition/tree/master/0397-integer-replacement) |
 | [1137-n-th-tribonacci-number](https://github.com/Rishupandey108/OurQuesition/tree/master/1137-n-th-tribonacci-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rishupandey108/OurQuesition/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
