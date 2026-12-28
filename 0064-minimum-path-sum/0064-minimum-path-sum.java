@@ -19,15 +19,15 @@ class Solution {
         }
 
          if(m<0 || n<0){
-            return Integer.MAX_VALUE;
+            return Integer.MAX_VALUE/2;
         }
 
         if(dp[m][n]!=-1) return dp[m][n];
 
-        int up =  FindMinPath(dp,grid,m-1,n);
-        int left =  FindMinPath(dp,grid,m,n-1);
+        int up = grid[m][n]+FindMinPath(dp,grid,m-1,n);
+        int left = grid[m][n]+FindMinPath(dp,grid,m,n-1);
         
 
-        return dp[m][n] = grid[m][n]+Math.min(left,up);
+        return dp[m][n] = Math.min(left,up);
     }
 }
