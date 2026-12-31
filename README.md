@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Rishupandey108/OurQuesition/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Rishupandey108/OurQuesition/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Rishupandey108/OurQuesition/tree/master/0066-plus-one) |
+| [0120-triangle](https://github.com/Rishupandey108/OurQuesition/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Rishupandey108/OurQuesition/tree/master/0198-house-robber) |
 | [0228-summary-ranges](https://github.com/Rishupandey108/OurQuesition/tree/master/0228-summary-ranges) |
 | [0229-majority-element-ii](https://github.com/Rishupandey108/OurQuesition/tree/master/0229-majority-element-ii) |
@@ -875,6 +876,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Rishupandey108/OurQuesition/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Rishupandey108/OurQuesition/tree/master/0064-minimum-path-sum) |
 | [0115-distinct-subsequences](https://github.com/Rishupandey108/OurQuesition/tree/master/0115-distinct-subsequences) |
+| [0120-triangle](https://github.com/Rishupandey108/OurQuesition/tree/master/0120-triangle) |
 | [0198-house-robber](https://github.com/Rishupandey108/OurQuesition/tree/master/0198-house-robber) |
 | [0313-super-ugly-number](https://github.com/Rishupandey108/OurQuesition/tree/master/0313-super-ugly-number) |
 | [0397-integer-replacement](https://github.com/Rishupandey108/OurQuesition/tree/master/0397-integer-replacement) |
