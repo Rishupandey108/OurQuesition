@@ -2,22 +2,25 @@ class Solution {
     public int minimumTotal(List<List<Integer>> triangle) {
         
         int n = triangle.size();
-       int dp[] = new int[n];
 
-        for(int i=0;i<n;i++){
-            dp[i] = triangle.get(n-1).get(i);
+        int[][] dp = new int[n][n];
+
+        for(int ar[]:dp){
+            Arrays.fill(ar,Integer.MAX_VALUE);
         }
 
-        for(int i=n-2;i>=0;i--){
+        return FindTotal(n,triangle,0,0,dp);
+    }
 
-            for(int j=0;j<=i;j++){
-                int d = triangle.get(i).get(j) + dp[j];
-                int ed = triangle.get(i).get(j) + dp[j+1];
+    public static int FindTotal(int n,List<List<Integer>> tri , int i,int j,int[][]dp){
 
-                dp[j] = Math.min(d,ed);
-            }
-        }
+        if(i==n-1) return tri.get(i).get(j);
 
-        return dp[0];
+        if(dp[i][j]!=Integer.MAX_VALUE) return dp[i][j];
+
+        int e = tri.get(i).get(j)+FindTotal(n,tri,i+1,j,dp);
+        int ed = tri.get(i).get(j)+FindTotal(n,tri,i+1,j+1,dp);
+
+        return dp[i][j] = Math.min(e,ed);
     }
 }
